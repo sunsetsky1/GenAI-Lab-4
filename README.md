@@ -11,7 +11,7 @@ The model reads a medical question and its research context, and answers yes, no
 ## Results
 | Model | Validation accuracy | Test accuracy |
 |---|---|---|
-| Before training | 0.58 |  |
+| Before training | 0.58 | 0.52 |
 | After training | 0.79 | 0.63 |
 
 Three trainings of the final setup scored 0.70, 0.68 and 0.79 on validation, so results vary noticeably between runs. The third is the published model.
