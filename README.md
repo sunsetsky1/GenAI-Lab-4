@@ -6,7 +6,7 @@ The model reads a medical question and its research context, and answers yes, no
 - Dataset: PubMedQA (`qiaojin/PubMedQA`, `pqa_labeled`), split into 700 train, 100 validation, 200 test (stratified, seed 42)
 - Model: Qwen2.5-1.5B-Instruct with a LoRA adapter trained with GRPO
 - Reward: 1 if the final answer is correct, otherwise 0. The answer is read from the last `Answer: ...` line, or from the first word if there is none.
-- Trained model: https://huggingface.co/YOUR_HF_USERNAME/qwen-pubmedqa-grpo
+- Trained model: https://huggingface.co/sunsetsky/qwen-pubmedqa-grpo
 
 ## Results
 | Model | Validation accuracy | Test accuracy |
