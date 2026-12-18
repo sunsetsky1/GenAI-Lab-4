@@ -6,10 +6,8 @@ from peft import PeftModel
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 BASE = "Qwen/Qwen2.5-1.5B-Instruct"
-# Change this to your Hugging Face username
 ADAPTER = "sunsetsky/qwen-pubmedqa-grpo"
 
-# These prompts must match the ones used in training
 SYSTEM = ("Answer the medical question using the context. "
           "Explain in at most two sentences. The last line must be exactly "
           "Answer: yes, Answer: no, or Answer: maybe, with no quotes or bold.")
