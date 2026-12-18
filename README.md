@@ -16,7 +16,7 @@ The model reads a medical question and its research context, and answers yes, no
 
 Three trainings of the final setup scored 0.70, 0.68 and 0.79 on validation, so results vary noticeably between runs. The third is the published model.
 
-## Examples (include at least one failure)
+## Examples
 | Question | Model answer | True answer | Correct |
 |---|---|---|---|
 | Does regular walking lower blood pressure in adults with mild hypertension?| yes | yes| correct|
